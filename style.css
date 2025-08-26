@@ -1,0 +1,92 @@
+body{
+  background: #e4ded8ff;  
+}
+
+.mainP{
+    width: 50%;
+    background: white;
+    margin: auto;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.firstImg{
+border-radius: 10px;
+}
+
+.header{
+    font-size: 30px;
+}
+
+.header1{
+    font-size: 25px;
+    margin-bottom: 0; 
+    color: rgb(237, 94, 216); 
+    margin-left: 20px;
+    padding-top: 20px;
+   
+
+
+}
+
+.firstDiv{
+
+}
+
+.secondDiv{
+  background: #e4ded8ff; 
+  width: 100%;
+ border-radius: 5px;
+ padding-bottom: 10px;
+
+}
+
+span{
+    font-weight: bold;
+}
+
+.firstList{
+    margin-bottom: 10px;
+}
+
+.header2{
+    color: rgb(237, 94, 216);
+}
+.thirdDiv{
+    border-radius: 5px;
+    padding-bottom: 10px;
+}
+.firstList1{
+    margin-bottom: 10px
+}
+
+
+.header3{
+    color: rgb(237, 94, 216);
+}
+
+.header4{
+    color: rgb(237, 94, 216);
+}
+
+.mainTable{
+    width: 100%;
+/* background-color: green; */
+/* padding: 5px; */
+}
+
+.tablerow{
+    border-bottom: 1px solid rgb(22, 22, 22);
+    border-collapse: collapse;
+
+    
+}
+
+
+
+
+
+
+
+
+
